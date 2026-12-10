@@ -184,8 +184,8 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0(@types/node@26.6.4)(@vitest/coverage-v8@5.1.0)(@vitest/ui@5.1.0)(jsdom@30.1.3)(msw@3.0.8(@types/node@26.6.4)(graphql@16.14.2)(supports-color@7.2.0)(typescript@6.0.3)(vite@8.1.3(@types/node@26.6.4)(jiti@2.6.1)(yaml@2.9.0)))(vite@8.1.3(@types/node@26.6.4)(jiti@2.6.1)(yaml@2.9.0))
       xxhash-addon:
-        specifier: 2.1.0
-        version: 2.1.0
+        specifier: 2.1.2
+        version: 2.1.2(@types/node@26.6.4)
 
   packages/array: {}
 
@@ -3676,9 +3676,14 @@ packages:
   xmlchars@2.2.0:
     resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==}
 
-  xxhash-addon@2.1.0:
-    resolution: {integrity: sha512-y69Lhs6msXn4eLPZkDqSKff3OLHyOL7a5lhxbJ0NN4x6XYhVI+lKIXt7JxQqSHssEhUWLgAWIbUbT9X9KUTbcw==}
+  xxhash-addon@2.1.2:
+    resolution: {integrity: sha512-mhErEVc0V31/UjoHPYe0VbvVPhuTb1VNbFmQ613tmD5NA30XSAu5N3vyv2/Ycx7TZedtE/Hr6Rp4l82tESNWrg==}
     engines: {node: '>=8.6.0 <9.0.0 || >=10.0.0'}
+    peerDependencies:
+      '@types/node': '*'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
 
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
@@ -7222,9 +7227,11 @@ snapshots:
 
   xmlchars@2.2.0: {}
 
-  xxhash-addon@2.1.0:
+  xxhash-addon@2.1.2(@types/node@26.6.4):
     dependencies:
       node-gyp-build: 4.8.4
+    optionalDependencies:
+      '@types/node': 26.6.4
 
   y18n@5.0.8: {}
 
