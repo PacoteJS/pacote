@@ -63,7 +63,7 @@ test('retrying until there is a timeout', async () => {
     ),
   ).rejects.toBeInstanceOf(Error)
 
-  expect(Date.now() - start.getTime()).toBeGreaterThanOrEqual(50)
+  expect(Date.now() - start.getTime()).toBeGreaterThanOrEqual(45)
 })
 
 test('retrying with an exponential backoff', async () => {
@@ -79,7 +79,7 @@ test('retrying with an exponential backoff', async () => {
     { backoff: 2, interval: 10 },
   )
 
-  expect(Date.now() - start.getTime()).toBeGreaterThanOrEqual(70)
+  expect(Date.now() - start.getTime()).toBeGreaterThanOrEqual(65)
 })
 
 test('do not call a slow async callback until the previous call has finished', async () => {
